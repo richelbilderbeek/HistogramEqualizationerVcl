@@ -8,5 +8,4 @@ HistogramEqualizationer (VCL) is one of [Richèl Bilderbeek's tools](https://ric
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/HistogramEqualizationerVcl)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
